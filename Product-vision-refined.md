@@ -1,0 +1,4 @@
+We expect to achieve a product that can be used in education of younger people as introduction to programming. The project was created to be used in "Universidade Junior", however with our work we believe that it can be used for more purposes as long as connected to education in the first contacts with programming.
+Younger people will be attracted by the game itself and at the same time will be learning how to program in an introductory language like Lua.
+Our product will have the advantage of being free and open source which allows everyone to use it and implement new features allowing it to improve over time.
+In a most deep way our product will provide features beyond the TIC-80 educational resources, it will have a tests platform that allow teachers to make exercises and tests to it. This way, younger developers can test his code to check if it is correct and receive feedback for it.
